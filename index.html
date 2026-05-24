@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5c518">
+    <title>Roblox Update Tracker</title>
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/?size=100&id=30888&format=png&color=f5c518">
+    <meta property="og:title" content="Roblox Update Tracker">
+    <meta property="og:description" content="real-time roblox version updates for windows and mac not android and ios cuz fuck android and ios btw this shit is skidded to the max ❤️">
+    <meta property="og:image" content="https://dspekxodspexlaeluffk.supabase.co/storage/v1/object/public/images/1779646238980-n7a8augepm.png">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap');
+
+        body {
+            background-color: #1d1d1d;
+            color: #ebdbb2;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Outfit', sans-serif;
+        }
+
+        #home {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .center-text {
+            font-size: 3rem;
+            font-weight: bold;
+        }
+
+        .bot  { color: #f5c518; }
+        .lick { color: #ffffff; }
+
+        .links {
+            margin-top: 20px;
+        }
+
+        .links a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 1.5rem;
+            margin: 0 7px;
+            text-align: center;
+            cursor: pointer;
+        }
+
+        .links a:hover { color: #f5c518; }
+
+        #tutorial {
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            width: 100%;
+            max-width: 600px;
+            padding: 0 20px;
+            box-sizing: border-box;
+        }
+
+        .title {
+            font-size: 2.5rem;
+            font-weight: bold;
+            padding: 20px;
+            margin-bottom: -50px;
+            color: #f5c518;
+        }
+
+        .text {
+            font-size: 1.2rem;
+            padding: 20px;
+            margin-bottom: -50px;
+            color: #ffffff;
+        }
+
+        .goback {
+            color: #f5c518;
+            text-decoration: none;
+            font-size: 1.2rem;
+            display: block;
+            margin-top: 20px;
+            padding: 20px;
+            cursor: pointer;
+        }
+
+        .goback:hover { opacity: 0.8; }
+    </style>
+</head>
+<body>
+
+    <div id="home">
+        <div class="center-text">
+            <span class="lick">roblox update</span><span class="bot"> tracker</span>
+        </div>
+        <div class="links">
+            <a href="https://discord.com/oauth2/authorize?client_id=1507991280763011212&permissions=8&integration_type=0&scope=bot">invite</a>
+            <a href="https://discord.com/users/938124385817092096">support</a>
+            <a onclick="showTutorial()">tutorial</a>
+        </div>
+    </div>
+
+    <div id="tutorial">
+        <div class="title">How to setup</div>
+        <p class="text">1. Invite the bot.</p>
+        <p class="text">2. Go to the designated channel for Version Updates.</p>
+        <p class="text">3. Run the command /setchannel in the channel.</p>
+        <a class="goback" onclick="showHome()">Go back</a>
+    </div>
+
+    <script>
+        function showTutorial() {
+            document.getElementById('home').style.display = 'none';
+            document.getElementById('tutorial').style.display = 'flex';
+        }
+        function showHome() {
+            document.getElementById('tutorial').style.display = 'none';
+            document.getElementById('home').style.display = 'flex';
+        }
+    </script>
+
+</body>
+</html>
